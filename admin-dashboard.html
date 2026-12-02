@@ -201,7 +201,7 @@
 
 <hr>
 
-<h4>🏫 Mark Whole-Class Attendance</h4>
+<h4 style="color: #e00cb9;">🏫 Mark Whole-Class Attendance</h4>
 
 <label for="attendanceClass">Select class</label>
 <select id="attendanceClass" required>
@@ -227,7 +227,7 @@
 
 <hr>
 
-<h4>View Attendance Records</h4>
+<h4 style="color: #e00cb9;">View Attendance Records</h4>
     <label for="attendanceViewDate">Choose date</label>
     <label for="attendanceViewClass">Choose class</label>
 <select id="attendanceViewClass">
@@ -256,7 +256,7 @@
       <p id="marksMessage" class="status" role="status"></p>
     </form>
     <hr>
-    <h4>🏫 Enter Whole-Class Marks</h4>
+    <h4 style="color: #e00cb9;">🏫 Enter Whole-Class Marks</h4>
     <label for="classMarksClass">Select class</label>
     <select id="classMarksClass"><option value="">Select a class</option></select>
     <label for="classMarksExam">Exam name</label>
@@ -270,7 +270,7 @@
     <div id="classMarksList">Select a class, exam and subject, then click Load Students.</div>
     <button type="button" id="saveClassMarksButton">Save Whole-Class Marks</button>
     <hr>
-    <h4>View Student Results</h4>
+    <h4 style="color: #e00cb9;">View Student Results</h4>
     <label for="resultsStudent">Select a student (or all students)</label>
     <select id="resultsStudent"><option value="">All students</option></select>
     <button type="button" id="viewStudentResults">View Results</button>
@@ -291,7 +291,7 @@
 
     <form id="feeForm" class="fee-form-grid">
       <input id="feeEditId" type="hidden">
-      <h4 id="feeFormHeading" class="fee-form-heading">Add Fee Record</h4>
+      <h4 id="feeFormHeading" class="fee-form-heading" style="color: #e00cb3;">Add Fee Record</h4>
       <label for="feeStudent">Student</label>
       <select id="feeStudent" required><option value="">Loading students...</option></select>
       <label for="feeDescription">Fee description</label>
@@ -362,7 +362,7 @@
       </select>
       <label for="noticeDate">Notice/event date</label>
       <input id="noticeDate" type="date" required>
-      <label for="noticeDescription">Description</label>
+      <label for="noticeDescription" style="color: #064ef4;">Description</label>
       <textarea id="noticeDescription" rows="5" maxlength="5000" required placeholder="Write the full announcement…"></textarea>
       <label style="display:flex;gap:8px;align-items:center;"><input id="noticePublished" type="checkbox" checked style="width:auto;"> Publish on homepage immediately</label>
       <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;">
@@ -372,7 +372,7 @@
       <p id="noticeFormStatus" class="status" role="status" aria-live="polite"></p>
     </form>
     <hr>
-    <h4>Existing notices</h4>
+    <h3 style="color: #250793;"> 📢 Existing notices</h3>
     <button type="button" id="reloadNoticesButton">Refresh Notices</button>
     <p id="noticeListStatus" class="status" role="status" aria-live="polite"></p>
     <div id="adminNoticeList">Loading notices…</div>
